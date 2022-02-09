@@ -122,7 +122,7 @@ proxies:
   - { name: 🏁 ZZ 115,type: ss,server: "example.invalid",port:8090,cipher: aes-256-gcm,password: "REDACTED"}
   - { name: 🏁 ZZ 116,type: ss,server: "example.invalid",port:3389,cipher: aes-256-gcm,password: "REDACTED"}
   - { name: 🏁 ZZ 117,type: ss,server: "example.invalid",port:7307,cipher: aes-256-gcm,password: "REDACTED"}
-  - { name: 🏁 ZZ 118,type: ss,server: "example.invalid",port:8091,cipher: aes-256-gcm,password: "REDACTED",:}] 
+  - { name: 🏁 ZZ 118,type: ss,server: "example.invalid",port:8091,cipher: aes-256-gcm,password: "REDACTED",:}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
