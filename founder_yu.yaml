@@ -22,7 +22,7 @@ dns:
 
 proxies:
   - {name: 🇯🇵 JP 01, type: ss, server: "example.invalid", port: 443, cipher: aes-256-cfb, password: "REDACTED"}
-  - {name: 🇯🇵 JP 02, type: ss, server: "example.invalid", port: 3572, cipher: rc4-md5, password: "REDACTED"}
+  - {name: 🇯🇵 JP 02, type: ss, server: "example.invalid", port: 443, cipher: aes-256-cfb, password: "REDACTED"}
   - {name: 🇺🇸 US 01, type: ss, server: "example.invalid", port: 8009, cipher: aes-256-gcm, password: "REDACTED"}
   - {name: 🇺🇸 US 02, type: ss, server: "example.invalid", port: 5003, cipher: aes-256-gcm, password: "REDACTED"}
   - {name: 🇺🇸 US 03, type: ss, server: "example.invalid", port: 7307, cipher: aes-256-gcm, password: "REDACTED"}
@@ -69,18 +69,16 @@ proxies:
   - {name: 🇨🇦 CAN 10, type: ss, server: "example.invalid", port: 8090, cipher: aes-256-gcm, password: "REDACTED"}
   - {name: 🇨🇦 CAN 11, type: ss, server: "example.invalid", port: 8080, cipher: aes-256-gcm, password: "REDACTED"}
   - {name: 🇨🇦 CAN 12, type: ss, server: "example.invalid", port: 8090, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇦🇺 AUS 01, type: vmess, server: "example.invalid", port: 443, uuid: "00000000-0000-0000-0000-000000000000", alterId: 4, cipher: auto, udp: true, tls: true, network: ws, ws-path: /ws, ws-headers: {Host: 202.61.141.130}}
+  - {name: 🇦🇺 AUS 01, type: ss, server: "example.invalid", port: 2376, cipher: aes-256-gcm, password: "REDACTED"}
   - {name: 🇦🇺 AUS 02, type: ss, server: "example.invalid", port: 2376, cipher: aes-256-gcm, password: "REDACTED"}
   - {name: 🇩🇪 GER 01, type: ss, server: "example.invalid", port: 8090, cipher: aes-256-gcm, password: "REDACTED"}
 proxy-groups:
-  # select 用来允许用户手动选择 代理服务器 或 服务器组
   - name: 🛸 节点选择
     type: select
     proxies:
       - 🪄 自动选择
       - 🏝 按序连接
-      - 🇯🇵 JP 01
-      - 🇯🇵 JP 02
+      - DIRECT
       - 🇺🇸 US 01
       - 🇺🇸 US 02
       - 🇺🇸 US 03
@@ -107,6 +105,8 @@ proxy-groups:
       - 🇺🇸 US 24
       - 🇺🇸 US 25
       - 🇺🇸 US 26
+      - 🇯🇵 JP 01
+      - 🇯🇵 JP 02
       - 🇸🇪 SE 01
       - 🇸🇪 SE 02
       - 🇸🇪 SE 03
@@ -136,8 +136,6 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - 🇯🇵 JP 01
-      - 🇯🇵 JP 02
       - 🇺🇸 US 01
       - 🇺🇸 US 02
       - 🇺🇸 US 03
@@ -164,6 +162,8 @@ proxy-groups:
       - 🇺🇸 US 24
       - 🇺🇸 US 25
       - 🇺🇸 US 26
+      - 🇯🇵 JP 01
+      - 🇯🇵 JP 02
       - 🇸🇪 SE 01
       - 🇸🇪 SE 02
       - 🇸🇪 SE 03
@@ -187,14 +187,12 @@ proxy-groups:
       - 🇦🇺 AUS 01
       - 🇦🇺 AUS 02
       - 🇩🇪 GER 01 
-  # fallback 可以尽量按照用户书写的服务器顺序，在确保服务器可用的情况下，自动选择服务器
+
   - name: 🏝 按序连接
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - 🇯🇵 JP 01
-      - 🇯🇵 JP 02
       - 🇺🇸 US 01
       - 🇺🇸 US 02
       - 🇺🇸 US 03
@@ -221,6 +219,8 @@ proxy-groups:
       - 🇺🇸 US 24
       - 🇺🇸 US 25
       - 🇺🇸 US 26
+      - 🇯🇵 JP 01
+      - 🇯🇵 JP 02
       - 🇸🇪 SE 01
       - 🇸🇪 SE 02
       - 🇸🇪 SE 03
