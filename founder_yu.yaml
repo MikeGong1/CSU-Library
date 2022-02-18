@@ -1,3 +1,4 @@
+# https://github.com/changfengoss/pub   https://www.cfmem.com/search/label/free
 port: 7890
 socks-port: 7891
 redir-port: 7892
@@ -19,59 +20,36 @@ dns:
     - tls://13800000000.rubyfish.cn:853
     - tls://1.0.0.1:853
     - tls://dns.google:853
-
 proxies:
-  - {name: 🇯🇵 JP 01, type: ss, server: "example.invalid", port: 443, cipher: aes-256-cfb, password: "REDACTED"}
-  - {name: 🇯🇵 JP 02, type: ss, server: "example.invalid", port: 443, cipher: aes-256-cfb, password: "REDACTED"}
-  - {name: 🇺🇸 US 01, type: ss, server: "example.invalid", port: 8009, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 02, type: ss, server: "example.invalid", port: 5003, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 03, type: ss, server: "example.invalid", port: 7307, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 04, type: ss, server: "example.invalid", port: 3389, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 05, type: ss, server: "example.invalid", port: 9102, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 06, type: ss, server: "example.invalid", port: 2376, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 07, type: ss, server: "example.invalid", port: 5001, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 08, type: ss, server: "example.invalid", port: 8080, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 09, type: ss, server: "example.invalid", port: 5004, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 10, type: ss, server: "example.invalid", port: 8118, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 11, type: ss, server: "example.invalid", port: 8881, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 12, type: ss, server: "example.invalid", port: 5003, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 13, type: ss, server: "example.invalid", port: 2375, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 14, type: ss, server: "example.invalid", port: 2375, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 15, type: ss, server: "example.invalid", port: 2376, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 16, type: ss, server: "example.invalid", port: 3306, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 17, type: ss, server: "example.invalid", port: 8080, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 18, type: ss, server: "example.invalid", port: 9102, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 19, type: ss, server: "example.invalid", port: 3306, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 20, type: ss, server: "example.invalid", port: 443, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 21, type: ss, server: "example.invalid", port: 5004, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 22, type: ss, server: "example.invalid", port: 8090, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 23, type: ss, server: "example.invalid", port: 2375, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 24, type: ss, server: "example.invalid", port: 5004, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 25, type: ss, server: "example.invalid", port: 8091, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇺🇸 US 26, type: ss, server: "example.invalid", port: 9102, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇸🇪 SE 01, type: ss, server: "example.invalid", port: 8009, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇸🇪 SE 02, type: ss, server: "example.invalid", port: 5003, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇸🇪 SE 03, type: ss, server: "example.invalid", port: 8882, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇫🇷 FR 01, type: ss, server: "example.invalid", port: 8009, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇫🇷 FR 02, type: ss, server: "example.invalid", port: 5001, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇫🇷 FR 03, type: ss, server: "example.invalid", port: 443, cipher: chacha20-ietf-poly1305, password: "REDACTED"}
-  - {name: 🇫🇷 FR 04, type: ss, server: "example.invalid", port: 8009, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇫🇷 FR 05, type: ss, server: "example.invalid", port: 5003, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇨🇦 CAN 01, type: ss, server: "example.invalid", port: 7307, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇨🇦 CAN 02, type: ss, server: "example.invalid", port: 2375, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇨🇦 CAN 03, type: ss, server: "example.invalid", port: 8091, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇨🇦 CAN 04, type: ss, server: "example.invalid", port: 8119, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇨🇦 CAN 05, type: ss, server: "example.invalid", port: 7307, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇨🇦 CAN 06, type: ss, server: "example.invalid", port: 2375, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇨🇦 CAN 07, type: ss, server: "example.invalid", port: 8090, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇨🇦 CAN 08, type: ss, server: "example.invalid", port: 8090, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇨🇦 CAN 09, type: ss, server: "example.invalid", port: 2376, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇨🇦 CAN 10, type: ss, server: "example.invalid", port: 8090, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇨🇦 CAN 11, type: ss, server: "example.invalid", port: 8080, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇨🇦 CAN 12, type: ss, server: "example.invalid", port: 8090, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇦🇺 AUS 01, type: ss, server: "example.invalid", port: 2376, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇦🇺 AUS 02, type: ss, server: "example.invalid", port: 2376, cipher: aes-256-gcm, password: "REDACTED"}
-  - {name: 🇩🇪 GER 01, type: ss, server: "example.invalid", port: 8090, cipher: aes-256-gcm, password: "REDACTED"}
+  - {"name":"🇨🇳CN 1","server":"example.invalid","port":19048,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":0,"cipher":"auto","tls":false,"network":"ws","ws-opts":{"path":"/catnet","host":"cdn-cn.nekocloud.cn"}}
+  - {"name":"🇨🇳CN 2","server":"example.invalid","port":60009,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":0,"cipher":"auto","tls":false,"network":"ws","ws-opts":{"path":"/","host":"download.cn.connecat.com"}}
+  - {"name":"🇨🇳CN 3","server":"example.invalid","port":504,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":1,"cipher":"auto","tls":false,"network":"ws","ws-opts":{"path":"/niaoyun","host":"mf-hinet-tw-04.xncloud.xyz"}}
+  - {"name":"🇨🇳CN 4","server":"example.invalid","port":60010,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":0,"cipher":"auto","tls":false,"network":"ws","ws-opts":{"path":"/","host":"download.cn.connecat.com"}}
+  - {"name":"🇭🇰HK 1","server":"example.invalid","port":52299,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":2,"cipher":"auto","tls":false,"network":"none","ws-opts":{"path":"t.me/vpnpool","host":"99.wowogg.cyou"}}
+  - {"name":"🇭🇰HK 2","server":"example.invalid","port":52285,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":2,"cipher":"auto","tls":false,"network":"none","ws-opts":{"path":"t.me/vpnpool","host":"85.wowogg.cyou"}}
+  - {"name":"🇭🇰HK 3","server":"example.invalid","port":52333,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":2,"cipher":"auto","tls":false,"network":"none","ws-opts":{"path":"t.me/vpnpool","host":"133.wowogg.cyou"}}
+  - {"name":"🇭🇰HK 4","server":"example.invalid","port":52291,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":2,"cipher":"auto","tls":false,"network":"none","ws-opts":{"path":"t.me/vpnpool","host":"91.wowogg.cyou"}}
+  - {"name":"🇭🇰HK 5","server":"example.invalid","port":52228,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":2,"cipher":"auto","tls":false,"network":"none","ws-opts":{"path":"t.me/vpnpool","host":"128.wowogg.cyou"}}
+  - {"name":"🇭🇰HK 6","server":"example.invalid","port":52296,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":2,"cipher":"auto","tls":false,"network":"none","ws-opts":{"path":"/","host":"96.wgong.xyz"}}
+  - {"name":"🇭🇰HK 7","server":"example.invalid","port":52330,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":2,"cipher":"auto","tls":false,"network":"none","ws-opts":{"path":"/","host":"130.wgong.xyz"}}
+  - {"name":"🇯🇵JP 1","server":"example.invalid","port":18408,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":0,"cipher":"auto","tls":false,"network":"tcp","ws-opts":{"path":"/","host":"146.56.111.194"}}
+  - {"name":"🇫🇷FR 1","server":"example.invalid","port":2376,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇫🇷FR 2","server":"example.invalid","port":8888,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇫🇷FR 3","server":"example.invalid","port":9101,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇫🇷FR 4","server":"example.invalid","port":7306,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇬🇧GB 1","server":"example.invalid","port":5004,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇬🇧GB 2","server":"example.invalid","port":8080,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇬🇧GB 3","server":"example.invalid","port":5500,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇬🇧GB 4","server":"example.invalid","port":8118,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇬🇧GB 5","server":"example.invalid","port":5000,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇬🇧GB 6","server":"example.invalid","port":2375,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇬🇧GB 7","server":"example.invalid","port":3389,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦CA 1","server":"example.invalid","port":9101,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦CA 2","server":"example.invalid","port":7306,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇺🇸US 1","server":"example.invalid","port":3306,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇺🇸US 2","server":"example.invalid","port":5003,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇺🇸US 3","server":"example.invalid","port":5001,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  
 proxy-groups:
   - name: 🛸 节点选择
     type: select
@@ -79,173 +57,104 @@ proxy-groups:
       - 🪄 自动选择
       - 🏝 按序连接
       - DIRECT
-      - 🇺🇸 US 01
-      - 🇺🇸 US 02
-      - 🇺🇸 US 03
-      - 🇺🇸 US 04
-      - 🇺🇸 US 05
-      - 🇺🇸 US 06
-      - 🇺🇸 US 07
-      - 🇺🇸 US 08
-      - 🇺🇸 US 09
-      - 🇺🇸 US 10
-      - 🇺🇸 US 11
-      - 🇺🇸 US 12
-      - 🇺🇸 US 13
-      - 🇺🇸 US 14
-      - 🇺🇸 US 15
-      - 🇺🇸 US 16
-      - 🇺🇸 US 17
-      - 🇺🇸 US 18
-      - 🇺🇸 US 19
-      - 🇺🇸 US 20
-      - 🇺🇸 US 21
-      - 🇺🇸 US 22
-      - 🇺🇸 US 23
-      - 🇺🇸 US 24
-      - 🇺🇸 US 25
-      - 🇺🇸 US 26
-      - 🇯🇵 JP 01
-      - 🇯🇵 JP 02
-      - 🇸🇪 SE 01
-      - 🇸🇪 SE 02
-      - 🇸🇪 SE 03
-      - 🇫🇷 FR 01
-      - 🇫🇷 FR 02
-      - 🇫🇷 FR 03
-      - 🇫🇷 FR 04
-      - 🇫🇷 FR 05
-      - 🇨🇦 CAN 01
-      - 🇨🇦 CAN 02
-      - 🇨🇦 CAN 03
-      - 🇨🇦 CAN 04
-      - 🇨🇦 CAN 05
-      - 🇨🇦 CAN 06
-      - 🇨🇦 CAN 07
-      - 🇨🇦 CAN 08
-      - 🇨🇦 CAN 09
-      - 🇨🇦 CAN 10
-      - 🇨🇦 CAN 11
-      - 🇨🇦 CAN 12
-      - 🇦🇺 AUS 01
-      - 🇦🇺 AUS 02
-      - 🇩🇪 GER 01    
-  # url-test 自动选择与指定URL测速后，延迟最短的服务器
+      - 🇨🇳CN 1
+      - 🇨🇳CN 2
+      - 🇨🇳CN 3
+      - 🇨🇳CN 4
+      - 🇭🇰HK 1
+      - 🇭🇰HK 2
+      - 🇭🇰HK 3
+      - 🇭🇰HK 4
+      - 🇭🇰HK 5
+      - 🇭🇰HK 6
+      - 🇭🇰HK 7
+      - 🇯🇵JP 1
+      - 🇫🇷FR 1
+      - 🇫🇷FR 2
+      - 🇫🇷FR 3
+      - 🇫🇷FR 4
+      - 🇬🇧GB 1
+      - 🇬🇧GB 2
+      - 🇬🇧GB 3
+      - 🇬🇧GB 4
+      - 🇬🇧GB 5
+      - 🇬🇧GB 6
+      - 🇬🇧GB 7
+      - 🇨🇦CA 1
+      - 🇨🇦CA 2
+      - 🇺🇸US 1
+      - 🇺🇸US 2
+      - 🇺🇸US 3
+
   - name: 🪄 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - 🇺🇸 US 01
-      - 🇺🇸 US 02
-      - 🇺🇸 US 03
-      - 🇺🇸 US 04
-      - 🇺🇸 US 05
-      - 🇺🇸 US 06
-      - 🇺🇸 US 07
-      - 🇺🇸 US 08
-      - 🇺🇸 US 09
-      - 🇺🇸 US 10
-      - 🇺🇸 US 11
-      - 🇺🇸 US 12
-      - 🇺🇸 US 13
-      - 🇺🇸 US 14
-      - 🇺🇸 US 15
-      - 🇺🇸 US 16
-      - 🇺🇸 US 17
-      - 🇺🇸 US 18
-      - 🇺🇸 US 19
-      - 🇺🇸 US 20
-      - 🇺🇸 US 21
-      - 🇺🇸 US 22
-      - 🇺🇸 US 23
-      - 🇺🇸 US 24
-      - 🇺🇸 US 25
-      - 🇺🇸 US 26
-      - 🇯🇵 JP 01
-      - 🇯🇵 JP 02
-      - 🇸🇪 SE 01
-      - 🇸🇪 SE 02
-      - 🇸🇪 SE 03
-      - 🇫🇷 FR 01
-      - 🇫🇷 FR 02
-      - 🇫🇷 FR 03
-      - 🇫🇷 FR 04
-      - 🇫🇷 FR 05
-      - 🇨🇦 CAN 01
-      - 🇨🇦 CAN 02
-      - 🇨🇦 CAN 03
-      - 🇨🇦 CAN 04
-      - 🇨🇦 CAN 05
-      - 🇨🇦 CAN 06
-      - 🇨🇦 CAN 07
-      - 🇨🇦 CAN 08
-      - 🇨🇦 CAN 09
-      - 🇨🇦 CAN 10
-      - 🇨🇦 CAN 11
-      - 🇨🇦 CAN 12
-      - 🇦🇺 AUS 01
-      - 🇦🇺 AUS 02
-      - 🇩🇪 GER 01 
+      - 🇨🇳CN 1
+      - 🇨🇳CN 2
+      - 🇨🇳CN 3
+      - 🇨🇳CN 4
+      - 🇭🇰HK 1
+      - 🇭🇰HK 2
+      - 🇭🇰HK 3
+      - 🇭🇰HK 4
+      - 🇭🇰HK 5
+      - 🇭🇰HK 6
+      - 🇭🇰HK 7
+      - 🇯🇵JP 1
+      - 🇫🇷FR 1
+      - 🇫🇷FR 2
+      - 🇫🇷FR 3
+      - 🇫🇷FR 4
+      - 🇬🇧GB 1
+      - 🇬🇧GB 2
+      - 🇬🇧GB 3
+      - 🇬🇧GB 4
+      - 🇬🇧GB 5
+      - 🇬🇧GB 6
+      - 🇬🇧GB 7
+      - 🇨🇦CA 1
+      - 🇨🇦CA 2
+      - 🇺🇸US 1
+      - 🇺🇸US 2
+      - 🇺🇸US 3
 
   - name: 🏝 按序连接
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - 🇺🇸 US 01
-      - 🇺🇸 US 02
-      - 🇺🇸 US 03
-      - 🇺🇸 US 04
-      - 🇺🇸 US 05
-      - 🇺🇸 US 06
-      - 🇺🇸 US 07
-      - 🇺🇸 US 08
-      - 🇺🇸 US 09
-      - 🇺🇸 US 10
-      - 🇺🇸 US 11
-      - 🇺🇸 US 12
-      - 🇺🇸 US 13
-      - 🇺🇸 US 14
-      - 🇺🇸 US 15
-      - 🇺🇸 US 16
-      - 🇺🇸 US 17
-      - 🇺🇸 US 18
-      - 🇺🇸 US 19
-      - 🇺🇸 US 20
-      - 🇺🇸 US 21
-      - 🇺🇸 US 22
-      - 🇺🇸 US 23
-      - 🇺🇸 US 24
-      - 🇺🇸 US 25
-      - 🇺🇸 US 26
-      - 🇯🇵 JP 01
-      - 🇯🇵 JP 02
-      - 🇸🇪 SE 01
-      - 🇸🇪 SE 02
-      - 🇸🇪 SE 03
-      - 🇫🇷 FR 01
-      - 🇫🇷 FR 02
-      - 🇫🇷 FR 03
-      - 🇫🇷 FR 04
-      - 🇫🇷 FR 05
-      - 🇨🇦 CAN 01
-      - 🇨🇦 CAN 02
-      - 🇨🇦 CAN 03
-      - 🇨🇦 CAN 04
-      - 🇨🇦 CAN 05
-      - 🇨🇦 CAN 06
-      - 🇨🇦 CAN 07
-      - 🇨🇦 CAN 08
-      - 🇨🇦 CAN 09
-      - 🇨🇦 CAN 10
-      - 🇨🇦 CAN 11
-      - 🇨🇦 CAN 12
-      - 🇦🇺 AUS 01
-      - 🇦🇺 AUS 02
-      - 🇩🇪 GER 01 
+      - 🇨🇳CN 1
+      - 🇨🇳CN 2
+      - 🇨🇳CN 3
+      - 🇨🇳CN 4
+      - 🇭🇰HK 1
+      - 🇭🇰HK 2
+      - 🇭🇰HK 3
+      - 🇭🇰HK 4
+      - 🇭🇰HK 5
+      - 🇭🇰HK 6
+      - 🇭🇰HK 7
+      - 🇯🇵JP 1
+      - 🇫🇷FR 1
+      - 🇫🇷FR 2
+      - 🇫🇷FR 3
+      - 🇫🇷FR 4
+      - 🇬🇧GB 1
+      - 🇬🇧GB 2
+      - 🇬🇧GB 3
+      - 🇬🇧GB 4
+      - 🇬🇧GB 5
+      - 🇬🇧GB 6
+      - 🇬🇧GB 7
+      - 🇨🇦CA 1
+      - 🇨🇦CA 2
+      - 🇺🇸US 1
+      - 🇺🇸US 2
+      - 🇺🇸US 3
 
-rules:
+rules: 
  - DOMAIN-SUFFIX,local,DIRECT
  - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
  - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
