@@ -5,369 +5,334 @@ mode: Rule
 log-level: info
 external-controller: :9090
 proxies:
-  - {"name":"🇨🇦_CA_加拿大_1","server":"example.invalid","port":6697,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇺🇸_US_美国->🇯🇵_JP_日本_2","server":"example.invalid","port":2096,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":0,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"gongyijp1.yigeweizhuang.com"}}}
-  - {"name":"🇨🇦_CA_加拿大_3","server":"example.invalid","port":8090,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇺🇸_US_美国->🇮🇳_IN_印度_4","server":"example.invalid","port":2096,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":0,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"gongyiin1.yigeweizhuang.com"}}}
-  - {"name":"🇨🇦_CA_加拿大_5","server":"example.invalid","port":8118,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇮🇳_IN_印度_6","server":"example.invalid","port":8118,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇺🇸_US_美国->🇩🇪_DE_德国_7","server":"example.invalid","port":2096,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":0,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/"}}
-  - {"name":"🇺🇸_US_美国_8","server":"example.invalid","port":443,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":64,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/path/080331123005","headers":{"host":"www.95314708.xyz"}}}
-  - {"name":"🇺🇸_US_美国_9","server":"example.invalid","port":8091,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇳🇱_NL_荷兰_10","server":"example.invalid","port":443,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":64,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/path/261217002001","headers":{"host":"www.94226049.xyz"}}}
-  - {"name":"🇨🇦_CA_加拿大_11","server":"example.invalid","port":8091,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇺🇸_US_美国_12","server":"example.invalid","port":443,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":64,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/path/261217002001","headers":{"host":"www.20405808.xyz"}}}
-  - {"name":"🇬🇧_GB_英国_13","server":"example.invalid","port":7307,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_14","server":"example.invalid","port":8119,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_15","server":"example.invalid","port":443,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇫🇷_FR_法国_16","server":"example.invalid","port":8080,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_17","server":"example.invalid","port":5000,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_18","server":"example.invalid","port":8008,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇬🇧_GB_英国_19","server":"example.invalid","port":7306,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇬🇧_GB_英国_20","server":"example.invalid","port":7002,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇦🇪_AE_阿联酋_21","server":"example.invalid","port":2053,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":0,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/"}}
-  - {"name":"🇨🇦_CA_加拿大_22","server":"example.invalid","port":5001,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_23","server":"example.invalid","port":5600,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_24","server":"example.invalid","port":3306,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_25","server":"example.invalid","port":8000,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇰🇷_KR_韩国_1","server":"example.invalid","port":2053,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":1,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"kr2.futi.online"}}}
+  - {"name":"🇺🇸_US_美国_2","server":"example.invalid","port":8000,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇺🇸_US_美国_3","server":"example.invalid","port":7002,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇺🇸_US_美国_4","server":"example.invalid","port":8008,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇳_CN_中国->🇰🇷_KR_韩国_5","server":"example.invalid","port":40401,"type":"ss","cipher":"aes-128-gcm","password":"REDACTED"}
+  - {"name":"🇺🇸_US_美国_6","server":"example.invalid","port":443,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":64,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/getweather"}}
+  - {"name":"🇺🇸_US_美国->🇫🇷_FR_法国_7","server":"example.invalid","port":443,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":0,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/xrenblog/","headers":{"host":"ipv6.xrenblog.com"}}}
+  - {"name":"🇻🇳_VN_越南_8","server":"example.invalid","port":443,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":2,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/nmsl","headers":{"host":"0319hzm01.fans8.xyz"}}}
+  - {"name":"🇹🇼_TW_台湾_9","server":"example.invalid","port":443,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":2,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/nmsl","headers":{"host":"0319tw123.fans8.xyz"}}}
+  - {"name":"🇨🇦_CA_加拿大_10","server":"example.invalid","port":8118,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇺🇸_US_美国->🇫🇮_FI_芬兰_11","server":"example.invalid","port":443,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":0,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/"}}
+  - {"name":"🇨🇦_CA_加拿大_12","server":"example.invalid","port":8090,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_13","server":"example.invalid","port":6379,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_14","server":"example.invalid","port":7306,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_15","server":"example.invalid","port":7001,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_16","server":"example.invalid","port":8888,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_17","server":"example.invalid","port":8000,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_18","server":"example.invalid","port":7002,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇬🇧_GB_英国_19","server":"example.invalid","port":6679,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_20","server":"example.invalid","port":6379,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_21","server":"example.invalid","port":8119,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇬🇧_GB_英国_22","server":"example.invalid","port":443,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇰🇷_KR_韩国_23","server":"example.invalid","port":2053,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":1,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"kr3.futi.online"}}}
+  - {"name":"🇨🇦_CA_加拿大_24","server":"example.invalid","port":5500,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_25","server":"example.invalid","port":7002,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
   - {"name":"🇨🇦_CA_加拿大_26","server":"example.invalid","port":8118,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_27","server":"example.invalid","port":5500,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_28","server":"example.invalid","port":8009,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇳🇱_NL_荷兰_29","server":"example.invalid","port":443,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":64,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/path/080331123005","headers":{"host":"www.54872833.xyz"}}}
-  - {"name":"🇨🇦_CA_加拿大_30","server":"example.invalid","port":7307,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇳🇱_NL_荷兰_31","server":"example.invalid","port":443,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":64,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/path/353021140201","headers":{"host":"www.90408767.xyz"}}}
-  - {"name":"🇫🇷_FR_法国_32","server":"example.invalid","port":7307,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_33","server":"example.invalid","port":5601,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇺🇸_US_美国->🇯🇵_JP_日本_34","server":"example.invalid","port":2096,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":0,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"gongyijp2.yigeweizhuang.com"}}}
-  - {"name":"🇺🇸_US_美国->🇸🇬_SG_新加坡_35","server":"example.invalid","port":2096,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":0,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"gongyisg1.yigeweizhuang.com"}}}
-  - {"name":"🇨🇦_CA_加拿大_36","server":"example.invalid","port":7002,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_37","server":"example.invalid","port":5500,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_38","server":"example.invalid","port":9101,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_39","server":"example.invalid","port":2375,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇫🇷_FR_法国_40","server":"example.invalid","port":7001,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇺🇸_US_美国_41","server":"example.invalid","port":443,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":64,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/path/120306182525","headers":{"host":"www.19241194.xyz"}}}
-  - {"name":"🇨🇦_CA_加拿大_42","server":"example.invalid","port":9101,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇺🇸_US_美国_43","server":"example.invalid","port":443,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":64,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/path/080331123005","headers":{"host":"www.73788846.xyz"}}}
-  - {"name":"🇯🇵_JP_日本->🇺🇸_US_美国_44","server":"example.invalid","port":21153,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":1,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/db","headers":{"host":"us3.db-link.in"}}}
-  - {"name":"🇨🇦_CA_加拿大_45","server":"example.invalid","port":2376,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_46","server":"example.invalid","port":8888,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇺🇸_US_美国_47","server":"example.invalid","port":7002,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇬🇧_GB_英国_48","server":"example.invalid","port":2376,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_49","server":"example.invalid","port":8118,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_50","server":"example.invalid","port":3306,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_51","server":"example.invalid","port":8881,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_52","server":"example.invalid","port":7002,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇳🇱_NL_荷兰_53","server":"example.invalid","port":443,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":64,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/path/353021140201","headers":{"host":"www.11300814.xyz"}}}
-  - {"name":"🇨🇦_CA_加拿大_54","server":"example.invalid","port":7002,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_55","server":"example.invalid","port":7001,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_56","server":"example.invalid","port":8888,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_57","server":"example.invalid","port":7001,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_58","server":"example.invalid","port":9102,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇯🇵_JP_日本->🇺🇸_US_美国_59","server":"example.invalid","port":21152,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":1,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/db","headers":{"host":"us2.db-link.in"}}}
-  - {"name":"🇬🇧_GB_英国_60","server":"example.invalid","port":443,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_61","server":"example.invalid","port":5001,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_62","server":"example.invalid","port":7306,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_63","server":"example.invalid","port":8882,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇨🇦_CA_加拿大_64","server":"example.invalid","port":7001,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇺🇸_US_美国_65","server":"example.invalid","port":8090,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇦🇪_AE_阿联酋_66","server":"example.invalid","port":2053,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":0,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/"}}
-  - {"name":"🇬🇧_GB_英国_67","server":"example.invalid","port":443,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
-  - {"name":"🇺🇸_US_美国_68","server":"example.invalid","port":9101,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_27","server":"example.invalid","port":8119,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_28","server":"example.invalid","port":5500,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_29","server":"example.invalid","port":5001,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_30","server":"example.invalid","port":8118,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_31","server":"example.invalid","port":5001,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_32","server":"example.invalid","port":5000,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_33","server":"example.invalid","port":8888,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇬🇧_GB_英国_34","server":"example.invalid","port":7307,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇷🇺_RU_俄罗斯联邦_35","server":"example.invalid","port":443,"type":"vmess","uuid":"00000000-0000-0000-0000-000000000000","alterId":2,"cipher":"auto","tls":true,"network":"ws","ws-opts":{"path":"/nmsl","headers":{"host":"0319ru99.fans8.xyz"}}}
+  - {"name":"🇨🇦_CA_加拿大_36","server":"example.invalid","port":5003,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇬🇧_GB_英国_37","server":"example.invalid","port":8888,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_38","server":"example.invalid","port":2376,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_39","server":"example.invalid","port":5500,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_40","server":"example.invalid","port":7001,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_41","server":"example.invalid","port":9101,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_42","server":"example.invalid","port":2375,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_43","server":"example.invalid","port":8882,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_44","server":"example.invalid","port":6697,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_45","server":"example.invalid","port":6379,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_46","server":"example.invalid","port":5600,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_47","server":"example.invalid","port":5600,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_48","server":"example.invalid","port":9102,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_49","server":"example.invalid","port":3306,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_50","server":"example.invalid","port":6379,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇬🇧_GB_英国_51","server":"example.invalid","port":7002,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_52","server":"example.invalid","port":8881,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_53","server":"example.invalid","port":9101,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_54","server":"example.invalid","port":8009,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇺🇸_US_美国_55","server":"example.invalid","port":8888,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_56","server":"example.invalid","port":6697,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_57","server":"example.invalid","port":6697,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_58","server":"example.invalid","port":3306,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_59","server":"example.invalid","port":8009,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_60","server":"example.invalid","port":7307,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
+  - {"name":"🇨🇦_CA_加拿大_61","server":"example.invalid","port":8119,"type":"ss","cipher":"aes-256-gcm","password":"REDACTED"}
 proxy-groups:
   - name: 🛩 节点选择
     type: select
     proxies:
       - ♻️ 自动选择
       - 🎯 直连
-      - 🇨🇦_CA_加拿大_1
-      - 🇺🇸_US_美国->🇯🇵_JP_日本_2
-      - 🇨🇦_CA_加拿大_3
-      - 🇺🇸_US_美国->🇮🇳_IN_印度_4
-      - 🇨🇦_CA_加拿大_5
-      - 🇮🇳_IN_印度_6
-      - 🇺🇸_US_美国->🇩🇪_DE_德国_7
-      - 🇺🇸_US_美国_8
-      - 🇺🇸_US_美国_9
-      - 🇳🇱_NL_荷兰_10
-      - 🇨🇦_CA_加拿大_11
-      - 🇺🇸_US_美国_12
-      - 🇬🇧_GB_英国_13
+      - 🇰🇷_KR_韩国_1
+      - 🇺🇸_US_美国_2
+      - 🇺🇸_US_美国_3
+      - 🇺🇸_US_美国_4
+      - 🇨🇳_CN_中国->🇰🇷_KR_韩国_5
+      - 🇺🇸_US_美国_6
+      - 🇺🇸_US_美国->🇫🇷_FR_法国_7
+      - 🇻🇳_VN_越南_8
+      - 🇹🇼_TW_台湾_9
+      - 🇨🇦_CA_加拿大_10
+      - 🇺🇸_US_美国->🇫🇮_FI_芬兰_11
+      - 🇨🇦_CA_加拿大_12
+      - 🇨🇦_CA_加拿大_13
       - 🇨🇦_CA_加拿大_14
       - 🇨🇦_CA_加拿大_15
-      - 🇫🇷_FR_法国_16
+      - 🇨🇦_CA_加拿大_16
       - 🇨🇦_CA_加拿大_17
       - 🇨🇦_CA_加拿大_18
       - 🇬🇧_GB_英国_19
-      - 🇬🇧_GB_英国_20
-      - 🇦🇪_AE_阿联酋_21
-      - 🇨🇦_CA_加拿大_22
-      - 🇨🇦_CA_加拿大_23
+      - 🇨🇦_CA_加拿大_20
+      - 🇨🇦_CA_加拿大_21
+      - 🇬🇧_GB_英国_22
+      - 🇰🇷_KR_韩国_23
       - 🇨🇦_CA_加拿大_24
       - 🇨🇦_CA_加拿大_25
       - 🇨🇦_CA_加拿大_26
       - 🇨🇦_CA_加拿大_27
       - 🇨🇦_CA_加拿大_28
-      - 🇳🇱_NL_荷兰_29
+      - 🇨🇦_CA_加拿大_29
       - 🇨🇦_CA_加拿大_30
-      - 🇳🇱_NL_荷兰_31
-      - 🇫🇷_FR_法国_32
+      - 🇨🇦_CA_加拿大_31
+      - 🇨🇦_CA_加拿大_32
       - 🇨🇦_CA_加拿大_33
-      - 🇺🇸_US_美国->🇯🇵_JP_日本_34
-      - 🇺🇸_US_美国->🇸🇬_SG_新加坡_35
+      - 🇬🇧_GB_英国_34
+      - 🇷🇺_RU_俄罗斯联邦_35
       - 🇨🇦_CA_加拿大_36
-      - 🇨🇦_CA_加拿大_37
+      - 🇬🇧_GB_英国_37
       - 🇨🇦_CA_加拿大_38
       - 🇨🇦_CA_加拿大_39
-      - 🇫🇷_FR_法国_40
-      - 🇺🇸_US_美国_41
+      - 🇨🇦_CA_加拿大_40
+      - 🇨🇦_CA_加拿大_41
       - 🇨🇦_CA_加拿大_42
-      - 🇺🇸_US_美国_43
-      - 🇯🇵_JP_日本->🇺🇸_US_美国_44
+      - 🇨🇦_CA_加拿大_43
+      - 🇨🇦_CA_加拿大_44
       - 🇨🇦_CA_加拿大_45
       - 🇨🇦_CA_加拿大_46
-      - 🇺🇸_US_美国_47
-      - 🇬🇧_GB_英国_48
+      - 🇨🇦_CA_加拿大_47
+      - 🇨🇦_CA_加拿大_48
       - 🇨🇦_CA_加拿大_49
       - 🇨🇦_CA_加拿大_50
-      - 🇨🇦_CA_加拿大_51
+      - 🇬🇧_GB_英国_51
       - 🇨🇦_CA_加拿大_52
-      - 🇳🇱_NL_荷兰_53
+      - 🇨🇦_CA_加拿大_53
       - 🇨🇦_CA_加拿大_54
-      - 🇨🇦_CA_加拿大_55
+      - 🇺🇸_US_美国_55
       - 🇨🇦_CA_加拿大_56
       - 🇨🇦_CA_加拿大_57
       - 🇨🇦_CA_加拿大_58
-      - 🇯🇵_JP_日本->🇺🇸_US_美国_59
-      - 🇬🇧_GB_英国_60
+      - 🇨🇦_CA_加拿大_59
+      - 🇨🇦_CA_加拿大_60
       - 🇨🇦_CA_加拿大_61
-      - 🇨🇦_CA_加拿大_62
-      - 🇨🇦_CA_加拿大_63
-      - 🇨🇦_CA_加拿大_64
-      - 🇺🇸_US_美国_65
-      - 🇦🇪_AE_阿联酋_66
-      - 🇬🇧_GB_英国_67
-      - 🇺🇸_US_美国_68
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - 🇨🇦_CA_加拿大_1
-      - 🇺🇸_US_美国->🇯🇵_JP_日本_2
-      - 🇨🇦_CA_加拿大_3
-      - 🇺🇸_US_美国->🇮🇳_IN_印度_4
-      - 🇨🇦_CA_加拿大_5
-      - 🇮🇳_IN_印度_6
-      - 🇺🇸_US_美国->🇩🇪_DE_德国_7
-      - 🇺🇸_US_美国_8
-      - 🇺🇸_US_美国_9
-      - 🇳🇱_NL_荷兰_10
-      - 🇨🇦_CA_加拿大_11
-      - 🇺🇸_US_美国_12
-      - 🇬🇧_GB_英国_13
+      - 🇰🇷_KR_韩国_1
+      - 🇺🇸_US_美国_2
+      - 🇺🇸_US_美国_3
+      - 🇺🇸_US_美国_4
+      - 🇨🇳_CN_中国->🇰🇷_KR_韩国_5
+      - 🇺🇸_US_美国_6
+      - 🇺🇸_US_美国->🇫🇷_FR_法国_7
+      - 🇻🇳_VN_越南_8
+      - 🇹🇼_TW_台湾_9
+      - 🇨🇦_CA_加拿大_10
+      - 🇺🇸_US_美国->🇫🇮_FI_芬兰_11
+      - 🇨🇦_CA_加拿大_12
+      - 🇨🇦_CA_加拿大_13
       - 🇨🇦_CA_加拿大_14
       - 🇨🇦_CA_加拿大_15
-      - 🇫🇷_FR_法国_16
+      - 🇨🇦_CA_加拿大_16
       - 🇨🇦_CA_加拿大_17
       - 🇨🇦_CA_加拿大_18
       - 🇬🇧_GB_英国_19
-      - 🇬🇧_GB_英国_20
-      - 🇦🇪_AE_阿联酋_21
-      - 🇨🇦_CA_加拿大_22
-      - 🇨🇦_CA_加拿大_23
+      - 🇨🇦_CA_加拿大_20
+      - 🇨🇦_CA_加拿大_21
+      - 🇬🇧_GB_英国_22
+      - 🇰🇷_KR_韩国_23
       - 🇨🇦_CA_加拿大_24
       - 🇨🇦_CA_加拿大_25
       - 🇨🇦_CA_加拿大_26
       - 🇨🇦_CA_加拿大_27
       - 🇨🇦_CA_加拿大_28
-      - 🇳🇱_NL_荷兰_29
+      - 🇨🇦_CA_加拿大_29
       - 🇨🇦_CA_加拿大_30
-      - 🇳🇱_NL_荷兰_31
-      - 🇫🇷_FR_法国_32
+      - 🇨🇦_CA_加拿大_31
+      - 🇨🇦_CA_加拿大_32
       - 🇨🇦_CA_加拿大_33
-      - 🇺🇸_US_美国->🇯🇵_JP_日本_34
-      - 🇺🇸_US_美国->🇸🇬_SG_新加坡_35
+      - 🇬🇧_GB_英国_34
+      - 🇷🇺_RU_俄罗斯联邦_35
       - 🇨🇦_CA_加拿大_36
-      - 🇨🇦_CA_加拿大_37
+      - 🇬🇧_GB_英国_37
       - 🇨🇦_CA_加拿大_38
       - 🇨🇦_CA_加拿大_39
-      - 🇫🇷_FR_法国_40
-      - 🇺🇸_US_美国_41
+      - 🇨🇦_CA_加拿大_40
+      - 🇨🇦_CA_加拿大_41
       - 🇨🇦_CA_加拿大_42
-      - 🇺🇸_US_美国_43
-      - 🇯🇵_JP_日本->🇺🇸_US_美国_44
+      - 🇨🇦_CA_加拿大_43
+      - 🇨🇦_CA_加拿大_44
       - 🇨🇦_CA_加拿大_45
       - 🇨🇦_CA_加拿大_46
-      - 🇺🇸_US_美国_47
-      - 🇬🇧_GB_英国_48
+      - 🇨🇦_CA_加拿大_47
+      - 🇨🇦_CA_加拿大_48
       - 🇨🇦_CA_加拿大_49
       - 🇨🇦_CA_加拿大_50
-      - 🇨🇦_CA_加拿大_51
+      - 🇬🇧_GB_英国_51
       - 🇨🇦_CA_加拿大_52
-      - 🇳🇱_NL_荷兰_53
+      - 🇨🇦_CA_加拿大_53
       - 🇨🇦_CA_加拿大_54
-      - 🇨🇦_CA_加拿大_55
+      - 🇺🇸_US_美国_55
       - 🇨🇦_CA_加拿大_56
       - 🇨🇦_CA_加拿大_57
       - 🇨🇦_CA_加拿大_58
-      - 🇯🇵_JP_日本->🇺🇸_US_美国_59
-      - 🇬🇧_GB_英国_60
+      - 🇨🇦_CA_加拿大_59
+      - 🇨🇦_CA_加拿大_60
       - 🇨🇦_CA_加拿大_61
-      - 🇨🇦_CA_加拿大_62
-      - 🇨🇦_CA_加拿大_63
-      - 🇨🇦_CA_加拿大_64
-      - 🇺🇸_US_美国_65
-      - 🇦🇪_AE_阿联酋_66
-      - 🇬🇧_GB_英国_67
-      - 🇺🇸_US_美国_68
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 直连
       - ♻️ 自动选择
       - 🛩 节点选择
-      - 🇨🇦_CA_加拿大_1
-      - 🇺🇸_US_美国->🇯🇵_JP_日本_2
-      - 🇨🇦_CA_加拿大_3
-      - 🇺🇸_US_美国->🇮🇳_IN_印度_4
-      - 🇨🇦_CA_加拿大_5
-      - 🇮🇳_IN_印度_6
-      - 🇺🇸_US_美国->🇩🇪_DE_德国_7
-      - 🇺🇸_US_美国_8
-      - 🇺🇸_US_美国_9
-      - 🇳🇱_NL_荷兰_10
-      - 🇨🇦_CA_加拿大_11
-      - 🇺🇸_US_美国_12
-      - 🇬🇧_GB_英国_13
+      - 🇰🇷_KR_韩国_1
+      - 🇺🇸_US_美国_2
+      - 🇺🇸_US_美国_3
+      - 🇺🇸_US_美国_4
+      - 🇨🇳_CN_中国->🇰🇷_KR_韩国_5
+      - 🇺🇸_US_美国_6
+      - 🇺🇸_US_美国->🇫🇷_FR_法国_7
+      - 🇻🇳_VN_越南_8
+      - 🇹🇼_TW_台湾_9
+      - 🇨🇦_CA_加拿大_10
+      - 🇺🇸_US_美国->🇫🇮_FI_芬兰_11
+      - 🇨🇦_CA_加拿大_12
+      - 🇨🇦_CA_加拿大_13
       - 🇨🇦_CA_加拿大_14
       - 🇨🇦_CA_加拿大_15
-      - 🇫🇷_FR_法国_16
+      - 🇨🇦_CA_加拿大_16
       - 🇨🇦_CA_加拿大_17
       - 🇨🇦_CA_加拿大_18
       - 🇬🇧_GB_英国_19
-      - 🇬🇧_GB_英国_20
-      - 🇦🇪_AE_阿联酋_21
-      - 🇨🇦_CA_加拿大_22
-      - 🇨🇦_CA_加拿大_23
+      - 🇨🇦_CA_加拿大_20
+      - 🇨🇦_CA_加拿大_21
+      - 🇬🇧_GB_英国_22
+      - 🇰🇷_KR_韩国_23
       - 🇨🇦_CA_加拿大_24
       - 🇨🇦_CA_加拿大_25
       - 🇨🇦_CA_加拿大_26
       - 🇨🇦_CA_加拿大_27
       - 🇨🇦_CA_加拿大_28
-      - 🇳🇱_NL_荷兰_29
+      - 🇨🇦_CA_加拿大_29
       - 🇨🇦_CA_加拿大_30
-      - 🇳🇱_NL_荷兰_31
-      - 🇫🇷_FR_法国_32
+      - 🇨🇦_CA_加拿大_31
+      - 🇨🇦_CA_加拿大_32
       - 🇨🇦_CA_加拿大_33
-      - 🇺🇸_US_美国->🇯🇵_JP_日本_34
-      - 🇺🇸_US_美国->🇸🇬_SG_新加坡_35
+      - 🇬🇧_GB_英国_34
+      - 🇷🇺_RU_俄罗斯联邦_35
       - 🇨🇦_CA_加拿大_36
-      - 🇨🇦_CA_加拿大_37
+      - 🇬🇧_GB_英国_37
       - 🇨🇦_CA_加拿大_38
       - 🇨🇦_CA_加拿大_39
-      - 🇫🇷_FR_法国_40
-      - 🇺🇸_US_美国_41
+      - 🇨🇦_CA_加拿大_40
+      - 🇨🇦_CA_加拿大_41
       - 🇨🇦_CA_加拿大_42
-      - 🇺🇸_US_美国_43
-      - 🇯🇵_JP_日本->🇺🇸_US_美国_44
+      - 🇨🇦_CA_加拿大_43
+      - 🇨🇦_CA_加拿大_44
       - 🇨🇦_CA_加拿大_45
       - 🇨🇦_CA_加拿大_46
-      - 🇺🇸_US_美国_47
-      - 🇬🇧_GB_英国_48
+      - 🇨🇦_CA_加拿大_47
+      - 🇨🇦_CA_加拿大_48
       - 🇨🇦_CA_加拿大_49
       - 🇨🇦_CA_加拿大_50
-      - 🇨🇦_CA_加拿大_51
+      - 🇬🇧_GB_英国_51
       - 🇨🇦_CA_加拿大_52
-      - 🇳🇱_NL_荷兰_53
+      - 🇨🇦_CA_加拿大_53
       - 🇨🇦_CA_加拿大_54
-      - 🇨🇦_CA_加拿大_55
+      - 🇺🇸_US_美国_55
       - 🇨🇦_CA_加拿大_56
       - 🇨🇦_CA_加拿大_57
       - 🇨🇦_CA_加拿大_58
-      - 🇯🇵_JP_日本->🇺🇸_US_美国_59
-      - 🇬🇧_GB_英国_60
+      - 🇨🇦_CA_加拿大_59
+      - 🇨🇦_CA_加拿大_60
       - 🇨🇦_CA_加拿大_61
-      - 🇨🇦_CA_加拿大_62
-      - 🇨🇦_CA_加拿大_63
-      - 🇨🇦_CA_加拿大_64
-      - 🇺🇸_US_美国_65
-      - 🇦🇪_AE_阿联酋_66
-      - 🇬🇧_GB_英国_67
-      - 🇺🇸_US_美国_68
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🎯 直连
       - ♻️ 自动选择
       - 🛩 节点选择
-      - 🇨🇦_CA_加拿大_1
-      - 🇺🇸_US_美国->🇯🇵_JP_日本_2
-      - 🇨🇦_CA_加拿大_3
-      - 🇺🇸_US_美国->🇮🇳_IN_印度_4
-      - 🇨🇦_CA_加拿大_5
-      - 🇮🇳_IN_印度_6
-      - 🇺🇸_US_美国->🇩🇪_DE_德国_7
-      - 🇺🇸_US_美国_8
-      - 🇺🇸_US_美国_9
-      - 🇳🇱_NL_荷兰_10
-      - 🇨🇦_CA_加拿大_11
-      - 🇺🇸_US_美国_12
-      - 🇬🇧_GB_英国_13
+      - 🇰🇷_KR_韩国_1
+      - 🇺🇸_US_美国_2
+      - 🇺🇸_US_美国_3
+      - 🇺🇸_US_美国_4
+      - 🇨🇳_CN_中国->🇰🇷_KR_韩国_5
+      - 🇺🇸_US_美国_6
+      - 🇺🇸_US_美国->🇫🇷_FR_法国_7
+      - 🇻🇳_VN_越南_8
+      - 🇹🇼_TW_台湾_9
+      - 🇨🇦_CA_加拿大_10
+      - 🇺🇸_US_美国->🇫🇮_FI_芬兰_11
+      - 🇨🇦_CA_加拿大_12
+      - 🇨🇦_CA_加拿大_13
       - 🇨🇦_CA_加拿大_14
       - 🇨🇦_CA_加拿大_15
-      - 🇫🇷_FR_法国_16
+      - 🇨🇦_CA_加拿大_16
       - 🇨🇦_CA_加拿大_17
       - 🇨🇦_CA_加拿大_18
       - 🇬🇧_GB_英国_19
-      - 🇬🇧_GB_英国_20
-      - 🇦🇪_AE_阿联酋_21
-      - 🇨🇦_CA_加拿大_22
-      - 🇨🇦_CA_加拿大_23
+      - 🇨🇦_CA_加拿大_20
+      - 🇨🇦_CA_加拿大_21
+      - 🇬🇧_GB_英国_22
+      - 🇰🇷_KR_韩国_23
       - 🇨🇦_CA_加拿大_24
       - 🇨🇦_CA_加拿大_25
       - 🇨🇦_CA_加拿大_26
       - 🇨🇦_CA_加拿大_27
       - 🇨🇦_CA_加拿大_28
-      - 🇳🇱_NL_荷兰_29
+      - 🇨🇦_CA_加拿大_29
       - 🇨🇦_CA_加拿大_30
-      - 🇳🇱_NL_荷兰_31
-      - 🇫🇷_FR_法国_32
+      - 🇨🇦_CA_加拿大_31
+      - 🇨🇦_CA_加拿大_32
       - 🇨🇦_CA_加拿大_33
-      - 🇺🇸_US_美国->🇯🇵_JP_日本_34
-      - 🇺🇸_US_美国->🇸🇬_SG_新加坡_35
+      - 🇬🇧_GB_英国_34
+      - 🇷🇺_RU_俄罗斯联邦_35
       - 🇨🇦_CA_加拿大_36
-      - 🇨🇦_CA_加拿大_37
+      - 🇬🇧_GB_英国_37
       - 🇨🇦_CA_加拿大_38
       - 🇨🇦_CA_加拿大_39
-      - 🇫🇷_FR_法国_40
-      - 🇺🇸_US_美国_41
+      - 🇨🇦_CA_加拿大_40
+      - 🇨🇦_CA_加拿大_41
       - 🇨🇦_CA_加拿大_42
-      - 🇺🇸_US_美国_43
-      - 🇯🇵_JP_日本->🇺🇸_US_美国_44
+      - 🇨🇦_CA_加拿大_43
+      - 🇨🇦_CA_加拿大_44
       - 🇨🇦_CA_加拿大_45
       - 🇨🇦_CA_加拿大_46
-      - 🇺🇸_US_美国_47
-      - 🇬🇧_GB_英国_48
+      - 🇨🇦_CA_加拿大_47
+      - 🇨🇦_CA_加拿大_48
       - 🇨🇦_CA_加拿大_49
       - 🇨🇦_CA_加拿大_50
-      - 🇨🇦_CA_加拿大_51
+      - 🇬🇧_GB_英国_51
       - 🇨🇦_CA_加拿大_52
-      - 🇳🇱_NL_荷兰_53
+      - 🇨🇦_CA_加拿大_53
       - 🇨🇦_CA_加拿大_54
-      - 🇨🇦_CA_加拿大_55
+      - 🇺🇸_US_美国_55
       - 🇨🇦_CA_加拿大_56
       - 🇨🇦_CA_加拿大_57
       - 🇨🇦_CA_加拿大_58
-      - 🇯🇵_JP_日本->🇺🇸_US_美国_59
-      - 🇬🇧_GB_英国_60
+      - 🇨🇦_CA_加拿大_59
+      - 🇨🇦_CA_加拿大_60
       - 🇨🇦_CA_加拿大_61
-      - 🇨🇦_CA_加拿大_62
-      - 🇨🇦_CA_加拿大_63
-      - 🇨🇦_CA_加拿大_64
-      - 🇺🇸_US_美国_65
-      - 🇦🇪_AE_阿联酋_66
-      - 🇬🇧_GB_英国_67
-      - 🇺🇸_US_美国_68
   - name: 🎯 直连
     type: select
     proxies:
